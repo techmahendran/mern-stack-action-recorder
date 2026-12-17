@@ -1,13 +1,12 @@
 {
-  "name": "customerlabs-frontend",
+  "name": "MERN-Stack Task",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "nodemon src/server.js",
-    "start": "node src/server.js",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "dev": "nodemon backend/src/server.js",
+    "build": "npm install && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "node backend/src/server.js"
   },
   "dependencies": {
     "@fortawesome/free-solid-svg-icons": "^7.3.1",

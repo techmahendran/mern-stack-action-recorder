@@ -27,11 +27,11 @@ cd frontend
 npm install
 npm run dev
 ```
-Frontend: http://localhost:5173
+Frontend: http://localhost:5000
 
 Open:
-- `http://localhost:5173/?cl_widget=define` to show the widget.
-- `http://localhost:5173/?cl_widget=track` to hide the widget.
+- `http://localhost:5000/?cl_widget=define` to show the widget.
+- `http://localhost:5000/?cl_widget=track` to hide the widget.
 
 ## API
 - `GET /api/health`
