@@ -14,12 +14,20 @@ const request = async (
     },
   });
 
+  const contentType = response.headers.get("content-type");
+
+  if (!contentType?.includes("application/json")) {
+    const text = await response.text();
+
+    throw new Error(
+      `Expected JSON but received HTML or another response. URL: ${url}, Status: ${response.status}`
+    );
+  }
+
   const result = await response.json();
 
   if (!response.ok) {
-    throw new Error(
-      result.message || "API request failed"
-    );
+    throw new Error(result.message || "API request failed");
   }
 
   return result;
